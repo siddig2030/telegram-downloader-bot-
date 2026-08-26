@@ -193,3 +193,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+python-telegram-bot==20.7
+yt-dlp
+[phases.setup]
+aptPkgs = ['ffmpeg']
